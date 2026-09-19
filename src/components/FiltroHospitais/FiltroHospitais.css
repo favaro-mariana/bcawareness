@@ -1,0 +1,51 @@
+.filtros {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  background: var(--pink-pale);
+  padding: 1.4rem;
+  border-radius: var(--radius);
+  border: 1px solid rgba(248,187,208,0.4);
+}
+
+.filtro-input,
+.filtro-select {
+  flex: 1;
+  min-width: 180px;
+  padding: 0.75rem 1.1rem;
+  border: 1.5px solid var(--pink-light);
+  border-radius: var(--radius-sm);
+  font-size: 0.93rem;
+  font-family: var(--font-body);
+  background: var(--white);
+  color: var(--text);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.filtro-input { flex: 2; }
+
+.filtro-input:focus,
+.filtro-select:focus {
+  outline: none;
+  border-color: var(--pink);
+  box-shadow: 0 0 0 3px rgba(194,24,91,0.1);
+}
+
+.filtro-limpar {
+  padding: 0.75rem 1.2rem;
+  background: transparent;
+  border: 1.5px solid var(--pink);
+  border-radius: var(--radius-sm);
+  color: var(--pink);
+  font-size: 0.88rem;
+  font-family: var(--font-body);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background var(--transition), color var(--transition);
+}
+
+.filtro-limpar:hover {
+  background: var(--pink);
+  color: var(--white);
+}

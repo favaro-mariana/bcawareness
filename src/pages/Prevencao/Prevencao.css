@@ -1,0 +1,86 @@
+.habitos-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.35rem; }
+
+.habito-card {
+  background: var(--white);
+  border: 1px solid rgba(248,187,208,0.4);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition);
+}
+
+.habito-card:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
+
+.habito-icon { font-size: 2rem; color: var(--pink); flex-shrink: 0; }
+
+.habito-card h4 {
+  font-family: var(--font-sub);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gray-dark);
+  margin-bottom: 0.4rem;
+}
+
+.habito-card p { font-size: 0.88rem; color: var(--gray); line-height: 1.65; font-family: var(--font-body); }
+
+.mamografia-section { background: var(--pink); color: var(--white); padding: 5rem 0; }
+
+.mamografia-content { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: center; }
+
+.mamografia-text h2 {
+  font-family: var(--font-heading);
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.25;
+}
+
+.mamografia-text p { opacity: 0.9; line-height: 1.75; margin-bottom: 1rem; font-family: var(--font-body); }
+
+.mamografia-list { list-style: none; display: flex; flex-direction: column; gap: 0.65rem; }
+
+.mamografia-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  opacity: 0.95;
+  font-family: var(--font-body);
+}
+
+.mamografia-list li svg { flex-shrink: 0; }
+
+.mamografia-card {
+  background: rgba(255,255,255,0.15);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  text-align: center;
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.mamografia-card .big-icon { font-size: 4rem; margin-bottom: 1rem; }
+
+.mamografia-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.mamografia-card p { opacity: 0.9; font-size: 0.95rem; font-family: var(--font-body); }
+
+.autoexame-section { background: var(--gray-light); }
+
+.passos-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 2rem; }
+
+@media (max-width: 900px) {
+  .habitos-grid { grid-template-columns: 1fr; }
+  .mamografia-content { grid-template-columns: 1fr; }
+  .passos-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) { .passos-grid { grid-template-columns: 1fr; } }

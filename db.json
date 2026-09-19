@@ -1,0 +1,1203 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Admin BC Awareness",
+      "email": "admin@bc.com",
+      "senha": "admin123",
+      "telefone": "(11) 99999-0000",
+      "data_nascimento": "1985-03-10",
+      "plano_saude_id": null,
+      "admin": true,
+      "ativo": true
+    },
+    {
+      "id": 2,
+      "nome": "Maria Fernanda Silva",
+      "email": "maria@email.com",
+      "senha": "senha123",
+      "telefone": "(11) 98765-4321",
+      "data_nascimento": "1982-07-22",
+      "plano_saude_id": 1,
+      "admin": false,
+      "ativo": true
+    },
+    {
+      "id": 3,
+      "nome": "Ana Paula Rodrigues",
+      "email": "ana@email.com",
+      "senha": "senha456",
+      "telefone": "(21) 97654-3210",
+      "data_nascimento": "1975-11-05",
+      "plano_saude_id": 3,
+      "admin": false,
+      "ativo": true
+    },
+    {
+      "nome": "Pedro Miranda",
+      "email": "rm95240@gmail.com",
+      "senha": "rm95240",
+      "telefone": "11968750413",
+      "dataNascimento": "2005-02-15",
+      "planoSaude": "SulAmérica Especial",
+      "criadoEm": "2026-03-20T04:01:00.425Z",
+      "id": 4
+    }
+  ],
+  "planos_saude": [
+    {
+      "id": 1,
+      "nome": "Unimed Nacional",
+      "operadora": "Unimed"
+    },
+    {
+      "id": 2,
+      "nome": "Bradesco Saúde Top",
+      "operadora": "Bradesco Saúde"
+    },
+    {
+      "id": 3,
+      "nome": "Amil 400",
+      "operadora": "Amil"
+    },
+    {
+      "id": 4,
+      "nome": "SulAmérica Especial",
+      "operadora": "SulAmérica"
+    },
+    {
+      "id": 5,
+      "nome": "Hapvida Mais",
+      "operadora": "Hapvida"
+    },
+    {
+      "id": 6,
+      "nome": "NotreDame Intermédica Plus",
+      "operadora": "NotreDame Intermédica"
+    },
+    {
+      "id": 7,
+      "nome": "Porto Seguro Saúde Gold",
+      "operadora": "Porto Seguro Saúde"
+    },
+    {
+      "id": 8,
+      "nome": "Prevent Senior Premium",
+      "operadora": "Prevent Senior"
+    },
+    {
+      "id": 9,
+      "nome": "Cassi Família",
+      "operadora": "Cassi"
+    },
+    {
+      "id": 10,
+      "nome": "Geap Saúde",
+      "operadora": "Geap"
+    }
+  ],
+  "hospitais": [
+    {
+      "id": 1,
+      "nome": "Hospital das Clínicas de São Paulo",
+      "endereco": "Av. Dr. Enéas de Carvalho Aguiar, 255",
+      "bairro": "Cerqueira César",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "05403-010",
+      "telefone": "(11) 2661-0000",
+      "email": "contato@hcfmusp.org.br",
+      "website": "https://www.hcfmusp.org.br",
+      "latitude": -23.5558,
+      "longitude": -46.6697,
+      "tipo_atendimento": [
+        "SUS"
+      ],
+      "convenios_aceitos": [],
+      "especialidades": [
+        "Mastologia",
+        "Oncologia",
+        "Mamografia",
+        "Radioterapia"
+      ],
+      "servicos": [
+        "Diagnóstico",
+        "Tratamento cirúrgico",
+        "Quimioterapia",
+        "Radioterapia",
+        "Reabilitação"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–19h | Urgência: 24h",
+      "avaliacao_media": 4.7,
+      "total_avaliacoes": 312,
+      "foto_url": "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 2,
+      "nome": "Instituto Nacional de Câncer (INCA)",
+      "endereco": "Rua Marquês de Pombal, 125",
+      "bairro": "Centro",
+      "cidade": "Rio de Janeiro",
+      "estado": "RJ",
+      "cep": "20230-240",
+      "telefone": "(21) 3207-1000",
+      "email": "faleconosco@inca.gov.br",
+      "website": "https://www.inca.gov.br",
+      "latitude": -22.9083,
+      "longitude": -43.1764,
+      "tipo_atendimento": [
+        "SUS"
+      ],
+      "convenios_aceitos": [],
+      "especialidades": [
+        "Oncologia",
+        "Mastologia",
+        "Radioterapia",
+        "Genética Oncológica"
+      ],
+      "servicos": [
+        "Tratamento oncológico completo",
+        "Pesquisa clínica",
+        "Prevenção",
+        "Diagnóstico por imagem"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–18h",
+      "avaliacao_media": 4.8,
+      "total_avaliacoes": 540,
+      "foto_url": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 3,
+      "nome": "Hospital Sírio-Libanês",
+      "endereco": "Rua Dona Adma Jafet, 91",
+      "bairro": "Bela Vista",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "01308-050",
+      "telefone": "(11) 3155-0200",
+      "email": "contato@hsl.org.br",
+      "website": "https://www.hospitalsiriolibanes.org.br",
+      "latitude": -23.5573,
+      "longitude": -46.6536,
+      "tipo_atendimento": [
+        "convenio"
+      ],
+      "convenios_aceitos": [
+        "Bradesco Saúde",
+        "Amil",
+        "SulAmérica",
+        "Porto Seguro Saúde"
+      ],
+      "especialidades": [
+        "Mastologia",
+        "Oncologia",
+        "Genética Oncológica",
+        "Cirurgia Robótica"
+      ],
+      "servicos": [
+        "Diagnóstico avançado",
+        "Cirurgia robótica",
+        "Imunoterapia",
+        "Terapia-alvo"
+      ],
+      "horario_funcionamento": "Segunda a Sábado: 07h–20h | Urgência: 24h",
+      "avaliacao_media": 4.9,
+      "total_avaliacoes": 287,
+      "foto_url": "https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 4,
+      "nome": "Hospital A.C. Camargo Cancer Center",
+      "endereco": "Rua Prof. Antônio Prudente, 211",
+      "bairro": "Liberdade",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "01509-010",
+      "telefone": "(11) 2189-5000",
+      "email": "contato@accamargo.org.br",
+      "website": "https://www.accamargo.org.br",
+      "latitude": -23.5601,
+      "longitude": -46.6344,
+      "tipo_atendimento": [
+        "SUS",
+        "convenio"
+      ],
+      "convenios_aceitos": [
+        "Unimed",
+        "Bradesco Saúde",
+        "Amil",
+        "SulAmérica",
+        "Hapvida"
+      ],
+      "especialidades": [
+        "Oncologia",
+        "Mastologia",
+        "Cirurgia Oncológica",
+        "Medicina Nuclear"
+      ],
+      "servicos": [
+        "Ensaios clínicos",
+        "Reabilitação oncológica",
+        "Diagnóstico molecular",
+        "Quimioterapia"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–18h",
+      "avaliacao_media": 4.8,
+      "total_avaliacoes": 421,
+      "foto_url": "https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 5,
+      "nome": "Hospital de Câncer de Barretos",
+      "endereco": "Rua Antenor Duarte Villela, 1331",
+      "bairro": "Dr. Paulo Prata",
+      "cidade": "Barretos",
+      "estado": "SP",
+      "cep": "14784-400",
+      "telefone": "(17) 3321-6600",
+      "email": "contato@hcancerbarretos.com.br",
+      "website": "https://www.hcancerbarretos.com.br",
+      "latitude": -20.5573,
+      "longitude": -48.5675,
+      "tipo_atendimento": [
+        "SUS"
+      ],
+      "convenios_aceitos": [],
+      "especialidades": [
+        "Oncologia",
+        "Mastologia",
+        "Mamografia",
+        "Quimioterapia"
+      ],
+      "servicos": [
+        "Atendimento gratuito",
+        "Prevenção",
+        "Diagnóstico",
+        "Mutirões de rastreamento"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–17h",
+      "avaliacao_media": 4.9,
+      "total_avaliacoes": 698,
+      "foto_url": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 6,
+      "nome": "Hospital Universitário Walter Cantídio",
+      "endereco": "Rua Capitão Francisco Pedro, 1290",
+      "bairro": "Rodolfo Teófilo",
+      "cidade": "Fortaleza",
+      "estado": "CE",
+      "cep": "60430-372",
+      "telefone": "(85) 3366-8000",
+      "email": "huwc@ufc.br",
+      "website": "https://www.huwc.ufc.br",
+      "latitude": -3.7436,
+      "longitude": -38.5521,
+      "tipo_atendimento": [
+        "SUS"
+      ],
+      "convenios_aceitos": [],
+      "especialidades": [
+        "Mastologia",
+        "Oncologia",
+        "Cirurgia Geral",
+        "Radioterapia"
+      ],
+      "servicos": [
+        "Diagnóstico",
+        "Cirurgia",
+        "Acompanhamento oncológico",
+        "Pesquisa"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–17h",
+      "avaliacao_media": 4.5,
+      "total_avaliacoes": 183,
+      "foto_url": "https://images.unsplash.com/photo-1504439468489-c8920d796a29?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 7,
+      "nome": "Hospital Moinhos de Vento",
+      "endereco": "Rua Ramiro Barcelos, 910",
+      "bairro": "Moinhos de Vento",
+      "cidade": "Porto Alegre",
+      "estado": "RS",
+      "cep": "90035-001",
+      "telefone": "(51) 3314-3434",
+      "email": "contato@hmv.org.br",
+      "website": "https://www.hmv.org.br",
+      "latitude": -30.0277,
+      "longitude": -51.2087,
+      "tipo_atendimento": [
+        "convenio"
+      ],
+      "convenios_aceitos": [
+        "Unimed",
+        "Bradesco Saúde",
+        "SulAmérica",
+        "Porto Seguro Saúde",
+        "Amil"
+      ],
+      "especialidades": [
+        "Mastologia",
+        "Oncologia",
+        "Medicina Nuclear",
+        "Diagnóstico por Imagem"
+      ],
+      "servicos": [
+        "Diagnóstico por imagem",
+        "Biópsia",
+        "Tratamento multidisciplinar",
+        "Radioterapia"
+      ],
+      "horario_funcionamento": "Segunda a Sábado: 07h–20h | Urgência: 24h",
+      "avaliacao_media": 4.7,
+      "total_avaliacoes": 256,
+      "foto_url": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 8,
+      "nome": "Hospital das Clínicas da UFMG",
+      "endereco": "Av. Prof. Alfredo Balena, 110",
+      "bairro": "Santa Efigênia",
+      "cidade": "Belo Horizonte",
+      "estado": "MG",
+      "cep": "30130-100",
+      "telefone": "(31) 3409-9000",
+      "email": "hc@hc.ufmg.br",
+      "website": "https://www.hc.ufmg.br",
+      "latitude": -19.9245,
+      "longitude": -43.9352,
+      "tipo_atendimento": [
+        "SUS"
+      ],
+      "convenios_aceitos": [],
+      "especialidades": [
+        "Oncologia",
+        "Mastologia",
+        "Radioterapia",
+        "Cirurgia Oncológica"
+      ],
+      "servicos": [
+        "Atendimento pelo SUS",
+        "Pesquisa clínica",
+        "Tratamento integral",
+        "Quimioterapia"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–18h",
+      "avaliacao_media": 4.6,
+      "total_avaliacoes": 374,
+      "foto_url": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 9,
+      "nome": "Hospital Erasto Gaertner",
+      "endereco": "Rua Dr. Ovande do Amaral, 201",
+      "bairro": "Jardim das Américas",
+      "cidade": "Curitiba",
+      "estado": "PR",
+      "cep": "81520-060",
+      "telefone": "(41) 3361-5000",
+      "email": "contato@erastogaertner.com.br",
+      "website": "https://www.erastogaertner.com.br",
+      "latitude": -25.4667,
+      "longitude": -49.2317,
+      "tipo_atendimento": [
+        "SUS"
+      ],
+      "convenios_aceitos": [],
+      "especialidades": [
+        "Oncologia",
+        "Mastologia",
+        "Quimioterapia",
+        "Radioterapia"
+      ],
+      "servicos": [
+        "Tratamento gratuito",
+        "Diagnóstico",
+        "Cirurgia oncológica",
+        "Reabilitação"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–17h",
+      "avaliacao_media": 4.8,
+      "total_avaliacoes": 445,
+      "foto_url": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 10,
+      "nome": "Hospital Santa Izabel",
+      "endereco": "Praça Conselheiro Almeida Couto, 500",
+      "bairro": "Nazaré",
+      "cidade": "Salvador",
+      "estado": "BA",
+      "cep": "40050-410",
+      "telefone": "(71) 3203-8000",
+      "email": "contato@santaizabel.org.br",
+      "website": "https://www.santaizabel.org.br",
+      "latitude": -12.9833,
+      "longitude": -38.5167,
+      "tipo_atendimento": [
+        "SUS",
+        "convenio"
+      ],
+      "convenios_aceitos": [
+        "Unimed",
+        "Bradesco Saúde",
+        "Hapvida",
+        "NotreDame Intermédica"
+      ],
+      "especialidades": [
+        "Mastologia",
+        "Oncologia",
+        "Cirurgia Plástica Oncológica",
+        "Radioterapia"
+      ],
+      "servicos": [
+        "Diagnóstico",
+        "Tratamento",
+        "Reconstrução mamária",
+        "Quimioterapia"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–18h | Urgência: 24h",
+      "avaliacao_media": 4.6,
+      "total_avaliacoes": 198,
+      "foto_url": "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 11,
+      "nome": "Hospital de Base do Distrito Federal",
+      "endereco": "SMHS Área Especial Q. 101",
+      "bairro": "Asa Sul",
+      "cidade": "Brasília",
+      "estado": "DF",
+      "cep": "70335-900",
+      "telefone": "(61) 3315-1600",
+      "email": "ouvidoria@hbdf.saude.df.gov.br",
+      "website": "https://www.hbdf.saude.df.gov.br",
+      "latitude": -15.7942,
+      "longitude": -47.9142,
+      "tipo_atendimento": [
+        "SUS"
+      ],
+      "convenios_aceitos": [],
+      "especialidades": [
+        "Oncologia",
+        "Mastologia",
+        "Radioterapia",
+        "Quimioterapia"
+      ],
+      "servicos": [
+        "Diagnóstico",
+        "Tratamento cirúrgico",
+        "Quimioterapia",
+        "Radioterapia"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–18h | Urgência: 24h",
+      "avaliacao_media": 4.4,
+      "total_avaliacoes": 267,
+      "foto_url": "https://images.unsplash.com/photo-1512678080530-7760d81faba6?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 12,
+      "nome": "Hospital Universitário da USP",
+      "endereco": "Av. Prof. Lineu Prestes, 2565",
+      "bairro": "Butantã",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "05508-000",
+      "telefone": "(11) 3091-9200",
+      "email": "hu@hu.usp.br",
+      "website": "https://www.hu.usp.br",
+      "latitude": -23.5629,
+      "longitude": -46.7301,
+      "tipo_atendimento": [
+        "SUS"
+      ],
+      "convenios_aceitos": [],
+      "especialidades": [
+        "Mastologia",
+        "Oncologia",
+        "Mamografia",
+        "Cirurgia Conservadora"
+      ],
+      "servicos": [
+        "Diagnóstico",
+        "Cirurgia conservadora",
+        "Acompanhamento multidisciplinar",
+        "Radioterapia"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–17h",
+      "avaliacao_media": 4.5,
+      "total_avaliacoes": 189,
+      "foto_url": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 13,
+      "nome": "Hospital Universitário Onofre Lopes",
+      "endereco": "Av. Nilo Peçanha, 620",
+      "bairro": "Petrópolis",
+      "cidade": "Natal",
+      "estado": "RN",
+      "cep": "59012-300",
+      "telefone": "(84) 3342-5900",
+      "email": "huol@huol.ufrn.br",
+      "website": "https://www.huol.ufrn.br",
+      "latitude": -5.7945,
+      "longitude": -35.211,
+      "tipo_atendimento": [
+        "SUS"
+      ],
+      "convenios_aceitos": [],
+      "especialidades": [
+        "Mastologia",
+        "Oncologia",
+        "Cirurgia Geral",
+        "Radioterapia"
+      ],
+      "servicos": [
+        "Diagnóstico",
+        "Tratamento oncológico",
+        "Acompanhamento pós-operatório",
+        "Quimioterapia"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–17h",
+      "avaliacao_media": 4.4,
+      "total_avaliacoes": 142,
+      "foto_url": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 14,
+      "nome": "Hospital das Clínicas da UFPE",
+      "endereco": "Av. Prof. Moraes Rego, 1235",
+      "bairro": "Cidade Universitária",
+      "cidade": "Recife",
+      "estado": "PE",
+      "cep": "50670-901",
+      "telefone": "(81) 2126-3000",
+      "email": "hcpe@hcpe.com.br",
+      "website": "https://www.hcpe.com.br",
+      "latitude": -8.0522,
+      "longitude": -34.9511,
+      "tipo_atendimento": [
+        "SUS"
+      ],
+      "convenios_aceitos": [],
+      "especialidades": [
+        "Oncologia",
+        "Mastologia",
+        "Radioterapia",
+        "Quimioterapia"
+      ],
+      "servicos": [
+        "Tratamento oncológico completo",
+        "Pesquisa",
+        "Prevenção",
+        "Diagnóstico por imagem"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–18h",
+      "avaliacao_media": 4.5,
+      "total_avaliacoes": 231,
+      "foto_url": "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 15,
+      "nome": "Hospital Araújo Jorge",
+      "endereco": "Av. Delenda Rezende de Melo, 693",
+      "bairro": "Setor Universitário",
+      "cidade": "Goiânia",
+      "estado": "GO",
+      "cep": "74605-070",
+      "telefone": "(62) 3096-5000",
+      "email": "contato@accg.org.br",
+      "website": "https://www.accg.org.br",
+      "latitude": -16.6869,
+      "longitude": -49.2648,
+      "tipo_atendimento": [
+        "SUS"
+      ],
+      "convenios_aceitos": [],
+      "especialidades": [
+        "Oncologia",
+        "Mastologia",
+        "Quimioterapia",
+        "Radioterapia"
+      ],
+      "servicos": [
+        "Tratamento gratuito",
+        "Pesquisa clínica",
+        "Diagnóstico",
+        "Reabilitação"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 07h–17h",
+      "avaliacao_media": 4.7,
+      "total_avaliacoes": 389,
+      "foto_url": "https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&q=80",
+      "ativo": true
+    },
+    {
+      "id": 16,
+      "nome": "Clínica Oncovida",
+      "endereco": "Rua Visconde de Pirajá, 414",
+      "bairro": "Ipanema",
+      "cidade": "Rio de Janeiro",
+      "estado": "RJ",
+      "cep": "22410-002",
+      "telefone": "(21) 3520-4400",
+      "email": "contato@oncovida.com.br",
+      "website": "https://www.oncovida.com.br",
+      "latitude": -22.9856,
+      "longitude": -43.2096,
+      "tipo_atendimento": [
+        "convenio"
+      ],
+      "convenios_aceitos": [
+        "Unimed",
+        "Bradesco Saúde",
+        "Amil",
+        "SulAmérica",
+        "Porto Seguro Saúde",
+        "Prevent Senior"
+      ],
+      "especialidades": [
+        "Mastologia",
+        "Oncologia",
+        "Diagnóstico por Imagem",
+        "Genética Oncológica"
+      ],
+      "servicos": [
+        "Mamografia digital",
+        "Biópsia guiada",
+        "Consulta mastologista",
+        "Segunda opinião oncológica"
+      ],
+      "horario_funcionamento": "Segunda a Sexta: 08h–18h | Sábado: 08h–12h",
+      "avaliacao_media": 4.6,
+      "total_avaliacoes": 174,
+      "foto_url": "https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=600&q=80",
+      "ativo": true
+    }
+  ],
+  "avaliacoes_hospitais": [
+    {
+      "id": 1,
+      "hospital_id": 1,
+      "usuario_id": 2,
+      "nota": 5,
+      "comentario": "Atendimento excelente, equipe muito atenciosa e profissional. Me senti acolhida em todos os momentos.",
+      "data": "2024-08-10"
+    },
+    {
+      "id": 2,
+      "hospital_id": 2,
+      "usuario_id": 3,
+      "nota": 5,
+      "comentario": "O INCA é referência por um motivo. Tratamento de altíssima qualidade e totalmente gratuito. Sou muito grata.",
+      "data": "2024-07-22"
+    },
+    {
+      "id": 3,
+      "hospital_id": 5,
+      "usuario_id": 2,
+      "nota": 5,
+      "comentario": "Hospital de Barretos é incrível. Fui no mutirão de prevenção e fui atendida com muito cuidado e respeito.",
+      "data": "2024-09-05"
+    },
+    {
+      "id": 4,
+      "hospital_id": 3,
+      "usuario_id": 3,
+      "nota": 4,
+      "comentario": "Estrutura impecável e médicos muito competentes. O único ponto negativo é o tempo de espera para agendamento.",
+      "data": "2024-06-18"
+    },
+    {
+      "id": 5,
+      "hospital_id": 9,
+      "usuario_id": 2,
+      "nota": 5,
+      "comentario": "Erasto Gaertner salvou minha vida. Tratamento completo, gratuito e com uma equipe humana e dedicada.",
+      "data": "2024-10-02"
+    }
+  ],
+  "agendamentos": [
+    {
+      "id": 1,
+      "hospital_id": 1,
+      "usuario_id": 2,
+      "nome": "Maria Fernanda Silva",
+      "email": "maria@email.com",
+      "telefone": "(11) 98765-4321",
+      "data_desejada": "2025-02-15",
+      "horario": "09:00",
+      "tipo_consulta": "Consulta Mastologista",
+      "status": "confirmado"
+    },
+    {
+      "id": 2,
+      "hospital_id": 4,
+      "usuario_id": 3,
+      "nome": "Ana Paula Rodrigues",
+      "email": "ana@email.com",
+      "telefone": "(21) 97654-3210",
+      "data_desejada": "2025-02-20",
+      "horario": "14:00",
+      "tipo_consulta": "Mamografia",
+      "status": "pendente"
+    },
+    {
+      "id": 3,
+      "hospital_id": 7,
+      "usuario_id": null,
+      "nome": "Carla Beatriz Mendes",
+      "email": "carla.mendes@email.com",
+      "telefone": "(51) 99123-4567",
+      "data_desejada": "2025-03-05",
+      "horario": "10:30",
+      "tipo_consulta": "Ultrassonografia Mamária",
+      "status": "cancelado"
+    }
+  ],
+  "mensagens_contato": [
+    {
+      "id": 1,
+      "nome": "Juliana Costa",
+      "email": "juliana.costa@email.com",
+      "assunto": "Dúvida sobre mamografia pelo SUS",
+      "mensagem": "Olá, gostaria de saber como posso agendar uma mamografia pelo SUS na minha cidade. Tenho 52 anos e nunca fiz o exame. Aguardo orientações.",
+      "lida": true,
+      "created_at": "2024-11-10T14:32:00.000Z"
+    },
+    {
+      "id": 2,
+      "nome": "Roberto Almeida",
+      "email": "roberto.almeida@email.com",
+      "assunto": "Informações sobre o teste de risco",
+      "mensagem": "Minha esposa fez o teste de risco no site e o resultado deu moderado. O que ela deve fazer agora? Existe algum médico que ela possa consultar pelo SUS?",
+      "lida": false,
+      "created_at": "2024-11-18T09:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "nome": "Fernanda Lima",
+      "email": "fernanda.lima@email.com",
+      "assunto": "Sugestão de hospital para cadastro",
+      "mensagem": "Gostaria de sugerir o cadastro do Hospital Nossa Senhora das Graças de Curitiba, que também atende pelo SUS e tem um ótimo serviço de mastologia.",
+      "lida": false,
+      "created_at": "2024-12-01T16:45:00.000Z"
+    }
+  ],
+  "depoimentos": [
+    {
+      "id": 1,
+      "usuario_id": null,
+      "titulo": "A detecção precoce salvou minha vida",
+      "texto": "Fiz o autoexame em casa e percebi um pequeno nódulo. Fui ao médico imediatamente e o diagnóstico foi precoce. Hoje estou curada e quero encorajar todas as mulheres a se cuidarem.",
+      "status": "aprovado",
+      "created_at": "2024-03-15T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "usuario_id": null,
+      "titulo": "Superação e gratidão",
+      "texto": "Passei por cirurgia, quimioterapia e radioterapia. Foi difícil, mas com apoio da família e da equipe médica, venci. Não tenham medo de buscar ajuda.",
+      "status": "aprovado",
+      "created_at": "2024-05-20T14:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "usuario_id": null,
+      "titulo": "A mamografia que mudou tudo",
+      "texto": "Aos 42 anos fiz minha primeira mamografia e descobri um tumor pequeno. O tratamento foi rápido e eficaz. Façam seus exames, não deixem para depois!",
+      "status": "aprovado",
+      "created_at": "2024-07-10T09:15:00.000Z"
+    },
+    {
+      "id": 4,
+      "usuario_id": 2,
+      "titulo": "Plataforma que faz diferença",
+      "texto": "Encontrei o hospital mais próximo de mim pelo mapa e consegui agendar minha consulta. Que iniciativa incrível!",
+      "status": "aprovado",
+      "created_at": "2024-11-05T11:20:00.000Z"
+    },
+    {
+      "titulo": "Uma Mamografia no Momento Certo Mudou Minha História",
+      "texto": "A detecção precoce do câncer de mama salvou a minha vida. Eu não sentia dor e não imaginava que pudesse haver algo errado, mas decidi fazer os exames de rotina. Foi então que um pequeno tumor foi identificado ainda no início.\n\nReceber o diagnóstico foi um momento difícil, mas descobrir a doença precocemente fez toda a diferença. Pude iniciar o tratamento rapidamente, com mais opções terapêuticas e maiores chances de cura. Hoje, depois de superar essa fase, valorizo ainda mais a importância da prevenção e do acompanhamento médico.\n\nMeu depoimento é um incentivo para que outras pessoas não deixem os exames para depois. A detecção precoce pode fazer toda a diferença, permitindo um tratamento mais eficaz e aumentando significativamente as chances de recuperação. Cuidar da saúde é um ato de amor pela própria vida.",
+      "autor": "Mariana Fávaro Alcântara",
+      "usuarioId": 1,
+      "status": "pendente",
+      "data": "2026-07-02",
+      "id": 5
+    }
+  ],
+  "artigos": [
+    {
+      "id": 1,
+      "titulo": "Como fazer o autoexame das mamas corretamente",
+      "imagem_capa": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80",
+      "resumo": "Aprenda o passo a passo do autoexame e saiba quando e como realizá-lo para detectar alterações precocemente.",
+      "conteudo": "O autoexame das mamas é uma prática simples e importante que toda mulher deve realizar mensalmente. O melhor momento é entre o 7º e o 10º dia após o início da menstruação.\n\n**Passo 1 — Observação no espelho:** Fique de frente ao espelho com os braços ao longo do corpo. Observe o formato, tamanho e aparência das mamas. Depois levante os braços e repita.\n\n**Passo 2 — Palpação em pé:** Com a mão espalmada e os dedos unidos, palpe toda a mama em movimentos circulares, da axila até o mamilo.\n\n**Passo 3 — Palpação deitada:** Deite-se com um travesseiro sob o ombro do lado a ser examinado. Repita os movimentos circulares. Verifique também os mamilos e axilas.\n\nQualquer alteração encontrada deve ser comunicada ao médico imediatamente.",
+      "categoria": "autoexame",
+      "autor": "Dra. Fernanda Costa",
+      "publicado": true,
+      "created_at": "2024-09-01T08:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "titulo": "Mamografia: tire todas as suas dúvidas",
+      "imagem_capa": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80",
+      "resumo": "Quando fazer, com que frequência, se dói e o que esperar do exame.",
+      "conteudo": "A mamografia é o principal exame de rastreamento do câncer de mama. Ela usa raios-X de baixa dose para criar imagens detalhadas do tecido mamário.\n\n**Quando devo começar?** O Ministério da Saúde recomenda mamografia anual a partir dos 40 anos.\n\n**Dói?** Pode causar desconforto durante a compressão, mas é breve. Evite fazer nos dias próximos à menstruação.\n\n**Com que frequência?** Anualmente para mulheres de 40 a 74 anos. Pelo SUS, o intervalo é de 2 anos para mulheres de 50 a 69 anos.",
+      "categoria": "exames",
+      "autor": "Dr. Ricardo Alves",
+      "publicado": true,
+      "created_at": "2024-08-15T08:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "titulo": "Alimentação e câncer de mama: o que a ciência diz",
+      "imagem_capa": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80",
+      "resumo": "Descubra quais alimentos podem ajudar na prevenção e quais devem ser evitados.",
+      "conteudo": "A relação entre alimentação e câncer de mama é estudada há décadas. Padrões alimentares saudáveis estão associados à redução do risco.\n\n**Alimentos protetores:** Frutas e vegetais ricos em antioxidantes, fibras, peixes ricos em ômega-3 e azeite de oliva.\n\n**Alimentos a evitar:** Carnes processadas, ultraprocessados, açúcar em excesso e gorduras trans.\n\n**Álcool:** Mesmo o consumo moderado aumenta o risco. A recomendação é evitar completamente.",
+      "categoria": "prevencao",
+      "autor": "Dra. Juliana Martins",
+      "publicado": true,
+      "created_at": "2024-07-22T08:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "titulo": "Quimioterapia: o que esperar durante o tratamento",
+      "imagem_capa": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&q=80",
+      "resumo": "Um guia completo sobre o tratamento quimioterápico, seus efeitos colaterais e como se preparar.",
+      "conteudo": "A quimioterapia usa medicamentos para destruir células cancerígenas ou impedir seu crescimento.\n\n**Como funciona:** Os medicamentos são administrados em ciclos com intervalos de descanso para o organismo se recuperar.\n\n**Efeitos colaterais comuns:** Queda de cabelo temporária, náuseas, fadiga e maior suscetibilidade a infecções.\n\n**Apoio emocional:** Grupos de apoio e psicólogos especializados em oncologia são fundamentais durante o tratamento.",
+      "categoria": "tratamento",
+      "autor": "Dr. Paulo Henrique",
+      "publicado": true,
+      "created_at": "2024-06-10T08:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "titulo": "Outubro Rosa: a história do movimento",
+      "imagem_capa": "https://images.unsplash.com/photo-1609220136736-443140cffec6?w=600&q=80",
+      "resumo": "Conheça a origem do laço rosa e como o movimento global de conscientização surgiu e cresceu.",
+      "conteudo": "O Outubro Rosa é um movimento internacional de conscientização sobre o câncer de mama que ocorre todos os anos em outubro.\n\n**Origem:** Surgiu nos Estados Unidos no início dos anos 1990. A Fundação Susan G. Komen distribuiu laços rosa durante a Corrida pela Cura em Nova York em 1991.\n\n**No Brasil:** O movimento chegou na década de 1990 e hoje é amplamente adotado por hospitais, empresas e governos.\n\n**Como participar:** Use o laço rosa, compartilhe informações corretas e incentive as mulheres ao seu redor a fazerem seus exames.",
+      "categoria": "noticias",
+      "autor": "Redação BC Awareness",
+      "publicado": true,
+      "created_at": "2024-10-01T08:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "titulo": "Reconstrução mamária: opções e direitos",
+      "imagem_capa": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80",
+      "resumo": "Saiba tudo sobre a reconstrução mamária após mastectomia e seus direitos garantidos por lei.",
+      "conteudo": "A reconstrução mamária é um direito garantido por lei no Brasil (Lei 9.797/1999) para mulheres que realizaram mastectomia.\n\n**Técnicas disponíveis:** Implante de silicone, retalho do músculo grande dorsal, retalho DIEP e expansores teciduais.\n\n**Pelo SUS:** A reconstrução é oferecida gratuitamente. Converse com seu médico sobre as opções disponíveis na sua região.\n\n**Impacto emocional:** A reconstrução contribui significativamente para a autoestima e qualidade de vida.",
+      "categoria": "tratamento",
+      "autor": "Dra. Camila Souza",
+      "publicado": false,
+      "created_at": "2024-05-05T08:00:00.000Z"
+    }
+  ],
+ "perguntas_frequentes": [
+    {
+      "id": 1,
+      "pergunta": "O que é o câncer de mama?",
+      "resposta": "O câncer de mama é uma doença causada pela multiplicação desordenada de células da mama, formando um tumor maligno. É o tipo de câncer mais comum entre as mulheres no Brasil e no mundo, mas tem altas chances de cura quando detectado precocemente.",
+      "categoria": "sintomas"
+    },
+    {
+      "id": 2,
+      "pergunta": "Quais são os principais sintomas do câncer de mama?",
+      "resposta": "Os principais sinais incluem: nódulo ou caroço na mama ou axila, mudança no tamanho ou formato da mama, alteração na pele como vermelhidão ou aspecto de casca de laranja, inversão ou secreção no mamilo e dor persistente.",
+      "categoria": "sintomas"
+    },
+    {
+      "id": 3,
+      "pergunta": "A partir de que idade devo fazer mamografia?",
+      "resposta": "O Ministério da Saúde recomenda mamografia anual a partir dos 40 anos. Mulheres com histórico familiar devem iniciar antes, conforme orientação médica. Pelo SUS, mulheres de 50 a 69 anos têm direito à mamografia gratuita a cada 2 anos.",
+      "categoria": "exames"
+    },
+    {
+      "id": 4,
+      "pergunta": "Como fazer o autoexame das mamas?",
+      "resposta": "O autoexame deve ser feito mensalmente, entre o 7º e 10º dia após a menstruação. Observe as mamas no espelho com os braços ao longo do corpo e depois levantados. Em seguida, palpe toda a mama em movimentos circulares, tanto em pé quanto deitada.",
+      "categoria": "prevencao"
+    },
+    {
+      "id": 5,
+      "pergunta": "O autoexame substitui a mamografia?",
+      "resposta": "Não. O autoexame é uma prática complementar importante, mas não substitui a mamografia nem o exame clínico realizado pelo médico. Os três métodos juntos formam a melhor estratégia de rastreamento.",
+      "categoria": "exames"
+    },
+    {
+      "id": 6,
+      "pergunta": "Homens podem ter câncer de mama?",
+      "resposta": "Sim, embora seja muito menos comum. O câncer de mama em homens representa cerca de 1% de todos os casos. Os sintomas são semelhantes aos das mulheres: nódulo, alteração na pele ou no mamilo.",
+      "categoria": "sintomas"
+    },
+    {
+      "id": 7,
+      "pergunta": "Quais são os fatores de risco para o câncer de mama?",
+      "resposta": "Os principais fatores incluem: histórico familiar, mutações genéticas BRCA1 e BRCA2, menarca precoce, menopausa tardia, primeira gravidez após os 30 anos, uso prolongado de hormônios, sobrepeso após a menopausa, consumo de álcool e sedentarismo.",
+      "categoria": "prevencao"
+    },
+    {
+      "id": 8,
+      "pergunta": "O câncer de mama tem cura?",
+      "resposta": "Sim. Quando detectado precocemente nos estágios I e II, as taxas de sobrevivência em 5 anos chegam a 95-99%. O tratamento pode incluir cirurgia, quimioterapia, radioterapia, hormonioterapia e imunoterapia.",
+      "categoria": "tratamento"
+    },
+    {
+      "id": 9,
+      "pergunta": "Quais tratamentos estão disponíveis?",
+      "resposta": "Os principais tratamentos são: cirurgia como tumorectomia ou mastectomia, quimioterapia, radioterapia, hormonioterapia e terapias-alvo. O tratamento é individualizado e definido pela equipe médica com base no tipo e estágio do tumor.",
+      "categoria": "tratamento"
+    },
+    {
+      "id": 10,
+      "pergunta": "Como encontrar um hospital especializado pelo SUS?",
+      "resposta": "Você pode buscar hospitais na nossa página de Hospitais, filtrar por tipo SUS e encontrar o mais próximo de você. Também pode ligar para o Disque Saúde no número 136 ou acessar o site do Ministério da Saúde para informações sobre CACON e UNACON na sua região.",
+      "categoria": "hospitais"
+    },
+    {
+      "id": 11,
+      "pergunta": "A mamografia dói?",
+      "resposta": "Pode causar desconforto durante a compressão da mama, mas é breve. Para minimizar o desconforto, evite fazer o exame nos dias próximos à menstruação, quando as mamas ficam mais sensíveis.",
+      "categoria": "exames"
+    },
+    {
+      "id": 12,
+      "pergunta": "Posso prevenir o câncer de mama?",
+      "resposta": "Não é possível prevenir 100%, mas é possível reduzir significativamente o risco com alimentação saudável, prática regular de exercícios, manutenção do peso ideal, evitar álcool e tabaco, amamentação quando possível e realização regular de exames.",
+      "categoria": "prevencao"
+    }
+  ],
+  "glossario": [
+    {
+      "id": 1,
+      "termo": "Adenocarcinoma",
+      "definicao": "Tipo de câncer que se origina nas células glandulares. A maioria dos cânceres de mama são adenocarcinomas.",
+      "letra": "A"
+    },
+    {
+      "id": 2,
+      "termo": "Axila",
+      "definicao": "Região do sovaco. Os linfonodos axilares são analisados para verificar se o câncer se espalhou.",
+      "letra": "A"
+    },
+    {
+      "id": 3,
+      "termo": "Biópsia",
+      "definicao": "Procedimento para retirar uma amostra de tecido para análise laboratorial e confirmar ou descartar o diagnóstico de câncer.",
+      "letra": "B"
+    },
+    {
+      "id": 4,
+      "termo": "BRCA1 e BRCA2",
+      "definicao": "Genes que, quando mutados, aumentam significativamente o risco de câncer de mama e ovário. Podem ser identificados por teste genético.",
+      "letra": "B"
+    },
+    {
+      "id": 5,
+      "termo": "Carcinoma",
+      "definicao": "Tipo de câncer que se origina nas células epiteliais que revestem órgãos e tecidos. A maioria dos cânceres de mama são carcinomas.",
+      "letra": "C"
+    },
+    {
+      "id": 6,
+      "termo": "Carcinoma ductal in situ",
+      "definicao": "Células cancerígenas confinadas nos ductos mamários, sem invadir tecidos vizinhos. Considerado estágio 0, com excelente prognóstico.",
+      "letra": "C"
+    },
+    {
+      "id": 7,
+      "termo": "Ductos mamários",
+      "definicao": "Canais que transportam o leite das glândulas mamárias até o mamilo. Muitos cânceres de mama se originam nos ductos.",
+      "letra": "D"
+    },
+    {
+      "id": 8,
+      "termo": "Estágio",
+      "definicao": "Classificação do câncer de acordo com seu tamanho e extensão, de 0 a IV. Quanto menor o estágio, maior a chance de cura.",
+      "letra": "E"
+    },
+    {
+      "id": 9,
+      "termo": "Estrogênio",
+      "definicao": "Hormônio feminino que pode estimular o crescimento de alguns tipos de câncer de mama chamados hormônio-receptores positivos.",
+      "letra": "E"
+    },
+    {
+      "id": 10,
+      "termo": "Hormonioterapia",
+      "definicao": "Tratamento que bloqueia ou reduz a ação de hormônios que estimulam o crescimento do tumor. Indicado para tumores hormônio-receptores positivos.",
+      "letra": "H"
+    },
+    {
+      "id": 11,
+      "termo": "Imunoterapia",
+      "definicao": "Tratamento que estimula o sistema imunológico do próprio paciente a combater as células cancerígenas.",
+      "letra": "I"
+    },
+    {
+      "id": 12,
+      "termo": "Linfonodo",
+      "definicao": "Pequenas estruturas do sistema linfático que filtram substâncias nocivas. A análise dos linfonodos axilares indica se o câncer se espalhou.",
+      "letra": "L"
+    },
+    {
+      "id": 13,
+      "termo": "Lumpectomia",
+      "definicao": "Cirurgia conservadora que remove apenas o tumor e uma margem de tecido saudável ao redor, preservando a mama.",
+      "letra": "L"
+    },
+    {
+      "id": 14,
+      "termo": "Mamografia",
+      "definicao": "Exame de raios-X das mamas usado para rastreamento e diagnóstico do câncer de mama. Principal método de detecção precoce.",
+      "letra": "M"
+    },
+    {
+      "id": 15,
+      "termo": "Mastectomia",
+      "definicao": "Cirurgia de remoção total ou parcial da mama. Pode ser simples, radical modificada com remoção de linfonodos ou bilateral.",
+      "letra": "M"
+    },
+    {
+      "id": 16,
+      "termo": "Mastologia",
+      "definicao": "Especialidade médica dedicada ao estudo, diagnóstico e tratamento das doenças das mamas.",
+      "letra": "M"
+    },
+    {
+      "id": 17,
+      "termo": "Metástase",
+      "definicao": "Disseminação do câncer para outras partes do corpo além do local de origem, como ossos, pulmões, fígado ou cérebro.",
+      "letra": "M"
+    },
+    {
+      "id": 18,
+      "termo": "Nódulo",
+      "definicao": "Massa ou caroço palpável na mama. Pode ser benigno como cisto ou fibroadenoma, ou maligno. Todo nódulo deve ser avaliado por um médico.",
+      "letra": "N"
+    },
+    {
+      "id": 19,
+      "termo": "Oncologia",
+      "definicao": "Especialidade médica dedicada ao estudo, diagnóstico e tratamento do câncer.",
+      "letra": "O"
+    },
+    {
+      "id": 20,
+      "termo": "Quimioterapia",
+      "definicao": "Tratamento que usa medicamentos para destruir células cancerígenas. Pode ser administrada antes ou após a cirurgia.",
+      "letra": "Q"
+    },
+    {
+      "id": 21,
+      "termo": "Radioterapia",
+      "definicao": "Tratamento que usa radiação de alta energia para destruir células cancerígenas. Frequentemente usada após cirurgia conservadora.",
+      "letra": "R"
+    },
+    {
+      "id": 22,
+      "termo": "Receptor hormonal",
+      "definicao": "Proteína nas células tumorais que se liga a hormônios. Tumores receptor-positivos respondem à hormonioterapia.",
+      "letra": "R"
+    },
+    {
+      "id": 23,
+      "termo": "Tumor benigno",
+      "definicao": "Crescimento anormal de células que não é cancerígeno e não invade tecidos vizinhos nem se espalha para outras partes do corpo.",
+      "letra": "T"
+    },
+    {
+      "id": 24,
+      "termo": "Ultrassonografia mamária",
+      "definicao": "Exame de imagem que usa ondas sonoras para avaliar as mamas. Complementa a mamografia, especialmente em mamas densas.",
+      "letra": "U"
+    }
+  ],
+  "lembretes": [
+    {
+      "id": 1,
+      "usuario_id": 2,
+      "tipo_exame": "Mamografia",
+      "data_lembrete": "2025-03-01",
+      "email_notificacao": "maria@email.com",
+      "ativo": true
+    },
+    {
+      "id": 2,
+      "usuario_id": 3,
+      "tipo_exame": "Consulta Mastologista",
+      "data_lembrete": "2025-04-15",
+      "email_notificacao": "ana@email.com",
+      "ativo": true
+    }
+  ],
+  "diario_saude": [
+    {
+      "id": 1,
+      "usuario_id": 2,
+      "tipo_exame": "Mamografia",
+      "data_realizacao": "2024-09-10",
+      "local_realizacao": "Hospital das Clínicas de São Paulo",
+      "observacoes": "Resultado normal, sem alterações. Médico recomendou repetir em 12 meses."
+    },
+    {
+      "id": 2,
+      "usuario_id": 3,
+      "tipo_exame": "Ultrassonografia Mamária",
+      "data_realizacao": "2024-10-22",
+      "local_realizacao": "Clínica Oncovida - Rio de Janeiro",
+      "observacoes": "Identificado nódulo benigno de 4mm. Acompanhamento semestral recomendado."
+    }
+  ],
+  "resultados_teste_risco": [
+    {
+      "id": 1,
+      "usuario_id": 2,
+      "respostas": {
+        "idade": "40-50",
+        "historico_familiar": "sim",
+        "ja_teve_cancer": "nao",
+        "faz_mamografia": "sim",
+        "usa_hormonio": "nao",
+        "amamentou": "sim",
+        "pratica_exercicio": "sim",
+        "consome_alcool": "raramente"
+      },
+      "nivel_risco": "moderado",
+      "created_at": "2024-11-01T10:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "usuario_id": null,
+      "respostas": {
+        "idade": "50-60",
+        "historico_familiar": "nao",
+        "ja_teve_cancer": "nao",
+        "faz_mamografia": "nao",
+        "usa_hormonio": "nao",
+        "amamentou": "nao",
+        "pratica_exercicio": "nao",
+        "consome_alcool": "frequentemente"
+      },
+      "nivel_risco": "alto",
+      "created_at": "2024-11-15T16:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+.acess-widget {
+  position: fixed;
+  bottom: 1.75rem;
+  right: 1.75rem;
+  z-index: 9999;
+}
+
+.acess-toggle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--pink) !important;
+  color: #fff !important;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(194,24,91,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition);
+}
+
+.acess-toggle:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 24px rgba(194,24,91,0.5);
+}
+
+.acess-panel {
+  position: fixed;
+  bottom: 90px;
+  right: 1.75rem;
+  background: #fff !important;
+  color: #000 !important;
+  border: 1px solid rgba(248,187,208,0.5) !important;
+  border-radius: var(--radius);
+  padding: 1.4rem;
+  width: 230px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  animation: dropIn 0.18s ease;
+  z-index: 9999;
+}
+
+.acess-title {
+  font-family: var(--font-sub);
+  font-weight: 700;
+  color: var(--pink) !important;
+  margin-bottom: 1.1rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.acess-group { margin-bottom: 1.1rem; }
+
+.acess-group > span {
+  display: block;
+  font-family: var(--font-sub);
+  font-size: 0.82rem;
+  color: #222 !important;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.acess-btns {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.acess-btns button {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--pink-light) !important;
+  background: transparent !important;
+  color: var(--pink) !important;
+  cursor: pointer;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition);
+  font-family: var(--font-sub);
+  font-weight: 700;
+}
+
+.acess-btns button:hover {
+  background: var(--pink) !important;
+  color: #fff !important;
+  border-color: var(--pink) !important;
+}
+
+.acess-btns span {
+  font-family: var(--font-sub);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #222 !important;
+  min-width: 44px;
+  text-align: center;
+}
+
+.acess-contrast-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--pink-light) !important;
+  background: transparent !important;
+  color: var(--pink) !important;
+  cursor: pointer;
+  font-family: var(--font-sub);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: all var(--transition);
+}
+
+.acess-contrast-btn.active {
+  background: var(--pink) !important;
+  color: #fff !important;
+  border-color: var(--pink) !important;
+}
+
+.acess-reset {
+  width: 100%;
+  padding: 0.45rem;
+  border: none !important;
+  background: #f0f0f0 !important;
+  color: #555 !important;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-family: var(--font-sub);
+  font-size: 0.8rem;
+  transition: background var(--transition);
+}
+
+.acess-tema-btns {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.acess-tema-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.5rem;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--pink-light) !important;
+  background: transparent !important;
+  color: var(--pink) !important;
+  cursor: pointer;
+  font-family: var(--font-sub);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: all var(--transition);
+}
+
+.acess-tema-btn.active {
+  background: var(--pink) !important;
+  color: #fff !important;
+  border-color: var(--pink) !important;
+}
+
+.acess-reset:hover { background: #e0e0e0 !important; }
+
+/* Dark Mode */
+body.dark-mode .acess-group > span {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .acess-btns span {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .acess-title {
+  color: var(--pink-light) !important;
+}
+
+body.dark-mode .acess-btns button {
+  color: var(--pink-light) !important;
+  border-color: var(--pink-light) !important;
+}
+
+body.dark-mode .acess-btns button:hover {
+  background: var(--pink) !important;
+  color: #fff !important;
+}
+
+body.dark-mode .acess-contrast-btn,
+body.dark-mode .acess-tema-btn {
+  color: var(--pink-light) !important;
+  border-color: var(--pink-light) !important;
+}
+
+body.dark-mode .acess-reset {
+  background: #2a2a3e !important;
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .acess-reset:hover {
+  background: #3a3a4e !important;
+}

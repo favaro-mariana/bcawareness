@@ -1,0 +1,10 @@
+.lembrete-vencido { opacity: 0.7; border-color: #ffcdd2 !important; }
+.vencido-badge {
+  background: #e53935;
+  color: white;
+  font-size: 0.72rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 50px;
+  margin-left: 0.5rem;
+  font-weight: 700;
+}

@@ -1,0 +1,169 @@
+.hospital-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 1px solid rgba(248,187,208,0.35);
+  padding: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition);
+}
+
+.hospital-card:hover {
+  box-shadow: var(--shadow);
+  transform: translateY(-4px);
+}
+
+.hospital-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.hospital-icon {
+  color: var(--pink);
+  font-size: 1.6rem;
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.hospital-card-header h3 {
+  font-family: var(--font-sub);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gray-dark);
+  line-height: 1.35;
+  margin-bottom: 0.35rem;
+}
+
+.hospital-card-badges { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+
+.badge-dist {
+  background: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.72rem;
+  padding: 0.18rem 0.55rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-sub);
+  font-weight: 600;
+}
+
+.hospital-info { display: flex; flex-direction: column; gap: 0.35rem; }
+
+.hospital-info p {
+  font-size: 0.87rem;
+  color: var(--gray);
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-body);
+}
+
+.hospital-info p svg { color: var(--pink); flex-shrink: 0; }
+
+.hospital-especialidades { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+.tag {
+  background: var(--pink-pale);
+  color: var(--pink);
+  padding: 0.22rem 0.7rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-sub);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.hospital-servicos {
+  font-size: 0.87rem;
+  color: var(--gray);
+  line-height: 1.6;
+  font-family: var(--font-body);
+}
+
+/* Rating */
+.hospital-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  font-size: 0.87rem;
+  padding: 0.75rem 0;
+  border-top: 1px solid rgba(248,187,208,0.3);
+  border-bottom: 1px solid rgba(248,187,208,0.3);
+}
+
+.rating-media {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: var(--font-sub);
+  font-weight: 700;
+  color: var(--gray-dark);
+}
+
+.rating-sem { color: var(--gray); font-style: italic; font-size: 0.83rem; }
+
+.btn-avaliar {
+  background: none;
+  border: 1.5px solid var(--pink);
+  color: var(--pink);
+  padding: 0.25rem 0.8rem;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  font-family: var(--font-sub);
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: all var(--transition);
+}
+
+.btn-avaliar:hover { background: var(--pink); color: var(--white); }
+.ja-avaliou { font-family: var(--font-sub); font-size: 0.8rem; color: #2E7D32; font-weight: 600; }
+
+.avaliacao-form {
+  background: var(--pink-pale);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.estrelas { display: flex; gap: 0.2rem; }
+
+.estrela-btn {
+  background: none;
+  border: none;
+  color: #F59E0B;
+  font-size: 1.4rem;
+  cursor: pointer;
+  padding: 0;
+  transition: transform var(--transition);
+  line-height: 1;
+}
+
+.estrela-btn:hover:not(.readonly) { transform: scale(1.25); }
+.estrela-btn.readonly { cursor: default; }
+
+.avaliacao-input {
+  padding: 0.55rem 0.85rem;
+  border: 1.5px solid var(--pink-light);
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-family: var(--font-body);
+  background: var(--white);
+  transition: border-color var(--transition);
+}
+
+.avaliacao-input:focus { outline: none; border-color: var(--pink); }
+
+/* Actions */
+.hospital-card-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+
+.hospital-map-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  padding: 0.5rem 1.1rem;
+}

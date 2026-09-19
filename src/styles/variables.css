@@ -1,0 +1,46 @@
+/* ============================================
+   BC Awareness — Design System Variables
+   ============================================ */
+
+:root {
+  /* --- Cores --- */
+  --pink:        #C2185B;
+  --pink-vibrant: #E91E8C;
+  --pink-light:  #F8BBD0;
+  --pink-pale:   #FCE4EC;
+  --pink-dark:   #880E4F;
+  --pink-mid:    #AD1457;
+
+  --white:       #FFFFFF;
+  --gray-light:  #F5F5F5;
+  --gray-mid:    #EEEEEE;
+  --gray:        #757575;
+  --gray-dark:   #212121;
+  --text:        #212121;
+  --text-muted:  #757575;
+
+  /* --- Tipografia --- */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-sub:     'Montserrat', sans-serif;
+  --font-body:    'Lato', system-ui, sans-serif;
+
+  /* --- Sombras --- */
+  --shadow-sm:   0 2px 8px rgba(194, 24, 91, 0.08);
+  --shadow:      0 4px 20px rgba(194, 24, 91, 0.14);
+  --shadow-lg:   0 8px 40px rgba(194, 24, 91, 0.18);
+  --shadow-card: 0 2px 16px rgba(0, 0, 0, 0.08);
+
+  /* --- Bordas --- */
+  --radius-sm:   8px;
+  --radius:      16px;
+  --radius-lg:   24px;
+  --radius-full: 9999px;
+
+  /* --- Transições --- */
+  --transition:  0.25s ease;
+  --transition-slow: 0.4s ease;
+
+  /* --- Espaçamentos --- */
+  --section-py:  5rem;
+  --container:   1140px;
+}

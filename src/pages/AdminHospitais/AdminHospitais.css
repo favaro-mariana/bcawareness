@@ -1,0 +1,86 @@
+.ah-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.ah-count {
+  font-family: var(--font-sub);
+  color: var(--gray);
+  font-size: 0.92rem;
+}
+
+.ah-form {
+  background: var(--pink-pale);
+  border: 1px solid rgba(248,187,208,0.5);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.ah-form h3 {
+  font-family: var(--font-sub);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--gray-dark);
+  margin-bottom: 1.25rem;
+}
+
+.ah-form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.ah-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.ah-campo-full { grid-column: 1 / -1; }
+
+.ah-campo label {
+  font-family: var(--font-sub);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gray-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.ah-campo input,
+.ah-campo select,
+.ah-campo textarea {
+  padding: 0.6rem 0.85rem;
+  border: 1.5px solid var(--pink-light);
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-family: var(--font-body);
+  background: var(--white);
+  color: var(--text);
+  transition: border-color var(--transition);
+  resize: vertical;
+}
+
+.ah-campo input:focus,
+.ah-campo select:focus,
+.ah-campo textarea:focus {
+  outline: none;
+  border-color: var(--pink);
+  box-shadow: 0 0 0 3px rgba(194,24,91,0.08);
+}
+
+.ah-form-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 768px) {
+  .ah-form-grid { grid-template-columns: 1fr; }
+}
